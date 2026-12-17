@@ -1,0 +1,3 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA366/system_MCXA366.c:66:29:SystemInit	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA366/system_MCXA366.c:124:6:SystemCoreClockUpdate	8	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA366/system_MCXA366.c:135:29:SystemInitHook	4	static

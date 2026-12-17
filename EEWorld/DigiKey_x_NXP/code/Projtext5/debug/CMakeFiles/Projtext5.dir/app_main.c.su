@@ -1,0 +1,12 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_reset.h:303:20:RESET_ReleasePeripheralReset	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/edma_unified/fsl_edma.h:1501:20:EDMA_TriggerChannelStart	16	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:32:13:CycInit	4	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:39:17:Cyc	4	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:44:17:Us	16	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:54:13:DmaCb	24	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:65:13:DmaInit	48	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:76:13:DmaCopy	104	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:92:17:SwCrc32	32	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:109:17:HwCrc32	32	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:129:13:PrintMbps	40	static
+C:/Users/27348/ProjNXP/Projtext5/app_main.c:136:5:main	104	static

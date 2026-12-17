@@ -1,0 +1,15 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_clock.h:786:20:CLOCK_EnableClock	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_clock.h:824:20:CLOCK_DisableClock	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_reset.h:303:20:RESET_ReleasePeripheralReset	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:100:17:CRC_GetInstance	24	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:125:36:CRC_GetTransposeTypeFromReflectIn	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:137:36:CRC_GetTransposeTypeFromReflectOut	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:151:13:CRC_ConfigureAndStart	24	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:189:13:CRC_SetProtocolConfig	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:213:13:CRC_SetRawProtocolConfig	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:237:6:CRC_Init	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:266:6:CRC_Deinit	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:290:6:CRC_GetDefaultConfig	24	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:315:6:CRC_WriteData	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:356:10:CRC_Get32bitResult	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/crc/fsl_crc.c:370:10:CRC_Get16bitResult	24	static

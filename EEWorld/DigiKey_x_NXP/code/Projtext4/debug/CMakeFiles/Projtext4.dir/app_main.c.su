@@ -1,0 +1,10 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/arch/arm/CMSIS/Core/Include/core_cm33.h:2358:22:__NVIC_EnableIRQ	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_clock.h:786:20:CLOCK_EnableClock	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/gpio/fsl_gpio.h:346:20:GPIO_PinWrite	24	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/gpio/fsl_gpio.h:428:24:GPIO_PinRead	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/wwdt/fsl_wwdt.h:178:24:WWDT_GetStatusFlags	16	static
+C:/Users/27348/ProjNXP/Projtext4/app_main.c:30:6:WWDT0_IRQHandler	16	static
+C:/Users/27348/ProjNXP/Projtext4/app_main.c:46:13:PrintResetSource	16	static
+C:/Users/27348/ProjNXP/Projtext4/app_main.c:83:13:WwdtFeed	4	static
+C:/Users/27348/ProjNXP/Projtext4/app_main.c:89:13:WwdtInit	24	static
+C:/Users/27348/ProjNXP/Projtext4/app_main.c:108:5:main	24	static

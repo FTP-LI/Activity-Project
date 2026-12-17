@@ -1,0 +1,8 @@
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:52:6:BOARD_InitBootClocks	8	static
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:94:6:BOARD_BootClockFRO12M	24	static
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:186:6:BOARD_BootClockFROHF45M	24	static
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:279:6:BOARD_BootClockFROHF60M	24	static
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:372:6:BOARD_BootClockFROHF90M	24	static
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:466:6:BOARD_BootClockFROHF180M	24	static
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:570:6:BOARD_BootClockPLL180M	48	static
+C:/Users/27348/ProjNXP/Projtext4/frdmmcxa366/frdmmcxa366/clock_config.c:687:6:BOARD_BootClockPLL240M	48	static

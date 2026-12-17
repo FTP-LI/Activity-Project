@@ -1,0 +1,7 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/gpio/fsl_gpio.h:346:20:GPIO_PinWrite	24	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/gpio/fsl_gpio.h:428:24:GPIO_PinRead	16	static
+C:/Users/27348/ProjNXP/Projtext1/app_main.c:47:13:Key_Init	24	static
+C:/Users/27348/ProjNXP/Projtext1/app_main.c:56:16:Key_Scan	24	static
+C:/Users/27348/ProjNXP/Projtext1/app_main.c:76:13:Led_AllOff	8	static
+C:/Users/27348/ProjNXP/Projtext1/app_main.c:83:13:Led_Apply	16	static
+C:/Users/27348/ProjNXP/Projtext1/app_main.c:122:5:main	48	static

@@ -1,0 +1,2 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/gpio/fsl_gpio.h:346:20:GPIO_PinWrite	24	static
+C:/Users/27348/ProjNXP/Projtext1/frdmmcxa366/led_blinky/hardware_init.c:19:6:BOARD_InitHardware	8	static

@@ -1,0 +1,5 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_reset.h:303:20:RESET_ReleasePeripheralReset	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/gpio/fsl_gpio.h:346:20:GPIO_PinWrite	24	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/slcd/fsl_slcd.h:462:20:SLCD_SetBackPlanePhase	24	static
+C:/Users/27348/ProjNXP/Projtext2/frdmmcxa366/led_blinky/hardware_init.c:23:6:BOARD_SetSlcdBackPlanePhase	8	static
+C:/Users/27348/ProjNXP/Projtext2/frdmmcxa366/led_blinky/hardware_init.c:31:6:BOARD_InitHardware	8	static

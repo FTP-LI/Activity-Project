@@ -1,0 +1,7 @@
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_clock.h:786:20:CLOCK_EnableClock	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_clock.h:824:20:CLOCK_DisableClock	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/devices/MCX/MCXA/MCXA346/drivers/fsl_reset.h:303:20:RESET_ReleasePeripheralReset	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/inputmux/fsl_inputmux.c:70:17:INPUTMUX_GetInstance	24	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/inputmux/fsl_inputmux.c:96:6:INPUTMUX_Init	16	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/inputmux/fsl_inputmux.c:172:6:INPUTMUX_AttachSignal	32	static
+C:/nxp/SDK/frdm_mcxa366/mcuxsdk/drivers/inputmux/fsl_inputmux.c:239:6:INPUTMUX_Deinit	16	static

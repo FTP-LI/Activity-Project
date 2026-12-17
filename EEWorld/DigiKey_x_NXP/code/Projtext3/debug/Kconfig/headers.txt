@@ -1,0 +1,1 @@
+C:\Users\27348\ProjNXP\Projtext3\debug\mcux_config.h
