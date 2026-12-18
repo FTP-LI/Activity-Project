@@ -1,10 +1,12 @@
 # STM32 / CMake build trees
 build/
 
-# Python cache and packaged host tools (sources are the .py files)
+# Python cache. Keep the two packaged host viewers.
 __pycache__/
 *.pyc
 *.exe
+!B2_MicViewer.exe
+!A3_LevelViewer.exe
 
 # Local agent state and crash logs
 .workbuddy/
