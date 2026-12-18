@@ -1,0 +1,78 @@
+﻿=== B2 clean build @ 2026-12-17 17:23:55 ===
+active stage = 02_麦克风连续采样
+project dir  = C:\Users\27348\Desktop\Activity-Project\EEWorld\Let‘s_do_2026_4\任务\02_麦克风连续采样
+
+=== Toolchain ===
+arm-none-eabi-gcc.exe (GNU Tools for STM32 15.3.rel2.20261015-0600) 15.3.1 20260627
+cmake version 4.4.3
+ninja 1.13.2
+
+=== Clean: remove build\Debug ===
+build dir exists after clean: False
+
+=== Configure: cmake --preset Debug ===
+-- The C compiler identification is GNU 15.3.1
+-- The CXX compiler identification is GNU 15.3.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Users/27348/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Users/27348/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+cmake.exe : Build type: Debug
+所在位置 C:\Users\27348\Desktop\Activity-Project\EEWorld\Let‘s_do_2026_4\.vscode\to
+ols\b1_build.ps1:51 字符: 1
++ & "$cmb\cmake.exe" --preset Debug *> "$tmp\cfg.txt"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Build type: Debug:String) [], Rem 
+   oteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/Users/27348/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gcc.exe
+-- Configuring done (5.1s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/27348/Desktop/Activity-Project/EEWorld/Let‘s_do_2026_4/任务/02_麦克风连续采样/build/Debug
+
+=== Build: cmake --build --preset Debug ===
+[1/25] Building C object CMakeFiles/UsbMic.dir/Src/main.c.obj
+[2/25] Building C object CMakeFiles/UsbMic.dir/Src/sysmem.c.obj
+[3/25] Building ASM object CMakeFiles/UsbMic.dir/startup_stm32h533xx.s.obj
+[4/25] Building C object CMakeFiles/UsbMic.dir/Src/syscalls.c.obj
+[5/25] Building C object CMakeFiles/UsbMic.dir/Src/stm32h5xx_it.c.obj
+[6/25] Building C object CMakeFiles/UsbMic.dir/Src/stm32h5xx_hal_msp.c.obj
+[7/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Src/system_stm32h5xx.c.obj
+[8/25] Building C object CMakeFiles/UsbMic.dir/App/mic.c.obj
+[9/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_cortex.c.obj
+[10/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_rcc.c.obj
+[11/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_icache.c.obj
+[12/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_gpio.c.obj
+[13/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_flash_ex.c.obj
+[14/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_rcc_ex.c.obj
+[15/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_flash.c.obj
+[16/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_dma.c.obj
+[17/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_dma_ex.c.obj
+[18/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pwr.c.obj
+[19/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pwr_ex.c.obj
+[20/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_exti.c.obj
+[21/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal.c.obj
+[22/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_uart_ex.c.obj
+[23/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_uart.c.obj
+[24/25] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_i2s.c.obj
+[25/25] Linking C executable UsbMic.elf; Generating UsbMic.hex / .bin and printing size
+Memory region         Used Size  Region Size  %age Used
+             RAM:        4648 B       272 KB      1.67%
+           FLASH:       40744 B       512 KB      7.77%
+   text	   data	    bss	    dec	    hex	filename
+  40652	     92	   4552	  45296	   b0f0	C:/Users/27348/Desktop/Activity-Project/EEWorld/Let‘s_do_2026_4/任务/02_麦克风连续采样/build/Debug/UsbMic.elf
+
+=== Artifacts in build\Debug ===
+  UsbMic.bin           40744 bytes  17:24:10
+  UsbMic.elf         1612592 bytes  17:24:09
+  UsbMic.hex          114689 bytes  17:24:10
+
+=== B2 build OK (exit code 0) ===

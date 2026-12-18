@@ -1,0 +1,67 @@
+﻿=== A1 flash @ 2026-12-17 19:08:09 ===
+active stage = 05_低功耗优化
+
+> STM32_Programmer_CLI -c port=SWD mode=UR -w UsbMic.elf -v -rst   (cwd = build\Debug)
+
+      -------------------------------------------------------------------
+                       STM32CubeProgrammer v2.24.0                  
+      -------------------------------------------------------------------
+
+ST-LINK SN  : 004C00283235511037333439
+ST-LINK FW  : V3J13M4
+Board       : NUCLEO-H533RE
+Voltage     : 3.31V
+SWD freq    : 8000 KHz
+Connect mode: Under Reset
+Reset mode  : Hardware reset
+Device ID   : 0x478
+Revision ID : --
+Device name : STM32H533/523
+NVM size    : 512 KBytes
+Device type : MCU
+Device CPU  : Cortex-M33
+BL Version  : 0xE2
+SFSP Version: v1.2.0
+Debug in Low Power mode enabled
+
+
+
+Opening and parsing file: UsbMic.elf
+
+
+Memory Programming ...
+  File          : UsbMic.elf
+  Size          : 74.961 KB (76760 B) 
+  Address       : 0x08000000
+
+
+Erasing memory corresponding to segment 0:
+Erasing internal memory sectors [0 9]
+Download in Progress:
+�������������������������������������������������� 0%
+��������������������������������������� 79%����������� 100%
+
+File download complete
+Time elapsed during download operation: 00:00:00.572
+
+
+
+Verifying...
+
+
+Read progress:
+�������������������������������������������������� 50%
+������������������������������������������ 85%�������� 100%
+
+Time elapsed during verifying operation: 00:00:00.189
+
+
+Download verified successfully
+
+
+
+MCU Reset
+
+Software reset is performed
+
+=== A1 flash OK (exit code 0) ===

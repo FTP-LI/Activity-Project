@@ -1,0 +1,8 @@
+port=COM7 baud=115200 data=8 parity=N stop=1 flow=none encoding=UTF-8
+capture_seconds=3.0 bytes=32
+---- text ----
+Hello EEPW & DigiKey 得捷！
+---- hex ----
+48 65 6C 6C 6F 20 45 45 50 57 20 26 20 44 69 67 69 4B 65 79 20 E5 BE 97 E6 8D B7 EF BC 81 0D 0A
+check_greeting_utf8_bytes=True
+ends_with_CRLF=True

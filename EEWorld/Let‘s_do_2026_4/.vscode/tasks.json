@@ -1,0 +1,191 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "构建: 清理并编译 (当前任务工程)",
+            "detail": "读取 .vscode/active_stage.txt 指定的任务目录，用 STM32CubeCLT 删除 build 后重新 configure + build",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/.vscode/tools/b1_build.ps1"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": true,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": {
+                "owner": "gcc",
+                "source": "gcc",
+                "fileLocation": "autoDetect",
+                "pattern": {
+                    "regexp": "^(.*):(\\d+):(\\d+):\\s+(warning|error|note):\\s+(.*)$",
+                    "file": 1,
+                    "line": 2,
+                    "column": 3,
+                    "severity": 4,
+                    "message": 5
+                }
+            }
+        },
+        {
+            "label": "烧录: ST-LINK SWD (当前任务工程)",
+            "detail": "用 STM32_Programmer_CLI 把当前任务 build/Debug 下的 .elf 经 CN1 ST-LINK 烧录、校验并复位运行",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/.vscode/tools/b1_flash.ps1"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": true,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "串口: 监视 (COM7 115200, 终端流式 UTF-8)",
+            "detail": "集成终端里实时显示串口文本，增量解码解决 Serial Monitor 面板的中文乱码；Ctrl+C 退出",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/.vscode/tools/b1_monitor.ps1"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": true,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "串口: 采集两次冷启动 (自动复位, 存证据)",
+            "detail": "打开 COM7，经 ST-LINK 复位目标板两次，各采集 3 秒并核对 UTF-8 字节，写入 安装记录/<阶段>_测试/",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/.vscode/tools/b1_uart.ps1"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": true,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "串口: 记录当前固件输出 60 秒 (存统计 CSV)",
+            "detail": "不复位，连续记录 COM7 的 UTF-8 输出 60 秒；STAT 行整理为 <Bx>_stats.csv，原始文本存 <Bx>_stats_raw.txt（时长可在 .vscode/record_seconds.txt 修改）",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy",
+                "Bypass",
+                "-File",
+                "${workspaceFolder}/.vscode/tools/serial_log.ps1"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": true,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "上位机: 麦克风波形观察 (Qt, COM7 实时图形)",
+            "detail": "Qt(PySide6) 上位机窗口：实时波形(24ms包络)、dBFS 电平条、每秒 RMS 历史与 STAT 统计；点“开始”前先停掉 Serial Monitor 面板释放 COM7",
+            "type": "process",
+            "command": "C:/Users/27348/AppData/Local/Programs/Python/Python312/python.exe",
+            "args": [
+                "-B",
+                "${workspaceFolder}/任务/02_麦克风连续采样/上位机_Qt/mic_viewer_qt.py"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": false,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "上位机: 静音与音量 (Qt, COM7)",
+            "detail": "任务 07 上位机：滑块和静音键改 Windows 电平，两条波形对照 0 dB 参考和实际 USB 送出。点开始前先停掉 Serial Monitor 释放 COM7",
+            "type": "process",
+            "command": "C:/Users/27348/AppData/Local/Programs/Python/Python312/python.exe",
+            "args": [
+                "-B",
+                "${workspaceFolder}/任务/07_实用音频控制项/上位机_Qt/level_viewer_qt.py"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": false,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "PC录音: 录 USB UAC1 麦克风 8 秒 (WAV+每秒电平)",
+            "detail": "用 Windows 的 NUCLEO-H533RE UAC1 Mic 录音 8 秒（16 kHz 单声道），写 安装记录/B3_测试/B3_pc_record.wav/.csv；需先烧录 03 固件并接 CN3",
+            "type": "process",
+            "command": "C:/Users/27348/AppData/Local/Programs/Python/Python312/python.exe",
+            "args": [
+                "-u",
+                "-B",
+                "${workspaceFolder}/.vscode/tools/b3_record_test.py",
+                "8",
+                "${workspaceFolder}/安装记录/B3_测试/B3_pc_record"
+            ],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated",
+                "clear": true,
+                "focus": true,
+                "echo": true,
+                "showReuseMessage": false
+            },
+            "problemMatcher": []
+        }
+    ]
+}

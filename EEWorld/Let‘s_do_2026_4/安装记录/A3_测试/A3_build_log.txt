@@ -1,0 +1,354 @@
+﻿=== A3 clean build @ 2026-12-17 19:50:52 ===
+active stage = 07_实用音频控制项
+project dir  = C:\Users\27348\Desktop\Activity-Project\EEWorld\Let‘s_do_2026_4\任务\07_实用音频控制项
+
+=== Toolchain ===
+arm-none-eabi-gcc.exe (GNU Tools for STM32 15.3.rel2.20261015-0600) 15.3.1 20260627
+cmake version 4.4.3
+ninja 1.13.2
+
+=== Clean: remove build\Debug ===
+build dir exists after clean: False
+
+=== Configure: cmake --preset Debug ===
+-- The C compiler identification is GNU 15.3.1
+-- The CXX compiler identification is GNU 15.3.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Users/27348/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Users/27348/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+cmake.exe : Build type: Debug
+所在位置 C:\Users\27348\Desktop\Activity-Project\EEWorld\Let‘s_do_2026_4\.vscode\tools\b1_build.ps1:51 字符: 1
++ & "$cmb\cmake.exe" --preset Debug *> "$tmp\cfg.txt"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Build type: Debug:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/Users/27348/AppData/Local/stm32cube/bundles/gnu-tools-for-stm32/15.3.1+st.1/bin/arm-none-eabi-gcc.exe
+-- Configuring done (1.6s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/27348/Desktop/Activity-Project/EEWorld/Let‘s_do_2026_4/任务/07_实用音频控制项/build/Debug
+
+=== Build: cmake --build --preset Debug ===
+[1/303] Building ASM object CMakeFiles/UsbMic.dir/startup_stm32h533xx.s.obj
+[2/303] Building C object CMakeFiles/UsbMic.dir/Src/sysmem.c.obj
+[3/303] Building C object CMakeFiles/UsbMic.dir/Src/main.c.obj
+[4/303] Building C object CMakeFiles/UsbMic.dir/Src/stm32h5xx_it.c.obj
+[5/303] Building C object CMakeFiles/UsbMic.dir/Src/syscalls.c.obj
+[6/303] Building C object CMakeFiles/UsbMic.dir/Src/stm32h5xx_hal_msp.c.obj
+[7/303] Building C object CMakeFiles/UsbMic.dir/App/mic.c.obj
+[8/303] Building C object CMakeFiles/UsbMic.dir/App/usb_audio.c.obj
+[9/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_endpoint_create.c.obj
+[10/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_address_set.c.obj
+[11/303] Building C object CMakeFiles/UsbMic.dir/USBX/App/ux_device_descriptors.c.obj
+[12/303] Building C object CMakeFiles/UsbMic.dir/App/stream_ctrl.c.obj
+[13/303] Building C object CMakeFiles/UsbMic.dir/USBX/App/app_usbx_device.c.obj
+[14/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_endpoint_destroy.c.obj
+[15/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_endpoint_reset.c.obj
+[16/303] Building C object CMakeFiles/UsbMic.dir/USBX/App/app_usbx.c.obj
+[17/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_endpoint_status.c.obj
+[18/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_function.c.obj
+[19/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_frame_number_get.c.obj
+[20/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_endpoint_stall.c.obj
+[21/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_initialize.c.obj
+[22/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_initialize_complete.c.obj
+[23/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_transfer_abort.c.obj
+[24/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_state_change.c.obj
+[25/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_transfer_run.c.obj
+[26/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_activate.c.obj
+[27/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_dcd_sim_slave_transfer_request.c.obj
+[28/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_change.c.obj
+[29/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_deactivate.c.obj
+[30/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_entry.c.obj
+[31/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_initialize.c.obj
+[32/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_read.c.obj
+[33/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_write.c.obj
+[34/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_thread.c.obj
+[35/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_read_run.c.obj
+[36/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_alternate_setting_get.c.obj
+[37/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_alternate_setting_set.c.obj
+[38/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_class_register.c.obj
+[39/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_class_dpump_write_run.c.obj
+[40/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_class_unregister.c.obj
+[41/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_configuration_set.c.obj
+[42/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_clear_feature.c.obj
+[43/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_configuration_get.c.obj
+[44/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_control_request_process.c.obj
+[45/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_disconnect.c.obj
+[46/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_endpoint_stall.c.obj
+[47/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_descriptor_send.c.obj
+[48/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_get_status.c.obj
+[49/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_host_wakeup.c.obj
+[50/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_interface_delete.c.obj
+[51/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_initialize.c.obj
+[52/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_interface_start.c.obj
+[53/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_interface_get.c.obj
+[54/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_interface_set.c.obj
+[55/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_device_stack_microsoft_extension_register.c.obj
+[56/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_set_feature.c.obj
+[57/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_tasks_run.c.obj
+[58/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_device_stack_transfer_all_request_abort.c.obj
+[59/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_transfer_request.c.obj
+[60/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_transfer_abort.c.obj
+[61/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_asynch_queue_process.c.obj
+[62/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_uninitialize.c.obj
+[63/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_device_stack_transfer_run.c.obj
+[64/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_asynch_schedule.c.obj
+[65/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_hcd_sim_host_asynchronous_endpoint_destroy.c.obj
+[66/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_hcd_sim_host_asynchronous_endpoint_create.c.obj
+[67/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_ed_obtain.c.obj
+[68/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_controller_disable.c.obj
+[69/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_ed_td_clean.c.obj
+[70/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_endpoint_reset.c.obj
+[71/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_entry.c.obj
+[72/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_frame_number_get.c.obj
+[73/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_frame_number_set.c.obj
+[74/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_iso_schedule.c.obj
+[75/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_iso_queue_process.c.obj
+[76/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_initialize.c.obj
+[77/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_hcd_sim_host_isochronous_endpoint_create.c.obj
+[78/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_isochronous_td_obtain.c.obj
+[79/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_least_traffic_list_get.c.obj
+[80/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_periodic_schedule.c.obj
+[81/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_periodic_endpoint_destroy.c.obj
+[82/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_periodic_tree_create.c.obj
+[83/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_regular_td_obtain.c.obj
+[84/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_port_status_get.c.obj
+[85/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_port_reset.c.obj
+[86/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_request_interupt_transfer.c.obj
+[87/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_request_bulk_transfer.c.obj
+[88/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_request_control_transfer.c.obj
+[89/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_hcd_sim_host_request_isochronous_transfer.c.obj
+[90/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_request_transfer.c.obj
+[91/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_transaction_schedule.c.obj
+[92/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_timer_function.c.obj
+[93/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_transfer_abort.c.obj
+[94/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_uninitialize.c.obj
+[95/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_transfer_run.c.obj
+[96/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_activate.c.obj
+[97/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_deactivate.c.obj
+[98/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_configure.c.obj
+[99/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_endpoints_get.c.obj
+[100/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_read.c.obj
+[101/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_bandwidth_check.c.obj
+[102/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_entry.c.obj
+[103/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_ioctl.c.obj
+[104/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_class_dpump_write.c.obj
+[105/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_bandwidth_claim.c.obj
+[106/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_bandwidth_release.c.obj
+[107/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_device_scan.c.obj
+[108/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_call.c.obj
+[109/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_get.c.obj
+[110/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_instance_create.c.obj
+[111/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_instance_get.c.obj
+[112/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_instance_destroy.c.obj
+[113/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_instance_verify.c.obj
+[114/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_register.c.obj
+[115/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_host_stack_configuration_descriptor_parse.c.obj
+[116/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_interface_scan.c.obj
+[117/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_class_unregister.c.obj
+[118/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_configuration_enumerate.c.obj
+[119/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_host_stack_configuration_instance_create.c.obj
+[120/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_host_stack_configuration_instance_delete.c.obj
+[121/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_hcd_sim_host_interrupt_endpoint_create.c.obj
+[122/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_configuration_set.c.obj
+[123/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_host_stack_configuration_interface_scan.c.obj
+[124/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_configuration_interface_get.c.obj
+[125/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_address_set.c.obj
+[126/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_host_stack_device_configuration_activate.c.obj
+[127/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_delay_ms.c.obj
+[128/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/core/src/ux_host_stack_device_configuration_deactivate.c.obj
+[129/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_configuration_get.c.obj
+[130/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_descriptor_read.c.obj
+[131/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_get.c.obj
+[132/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_configuration_select.c.obj
+[133/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_configuration_reset.c.obj
+[134/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_remove.c.obj
+[135/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_resources_free.c.obj
+[136/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_endpoint_instance_create.c.obj
+[137/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_device_string_get.c.obj
+[138/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_endpoint_instance_delete.c.obj
+[139/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_endpoint_transfer_abort.c.obj
+[140/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_hcd_register.c.obj
+[141/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_endpoint_reset.c.obj
+[142/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_enum_thread_entry.c.obj
+[143/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_hcd_unregister.c.obj
+[144/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_hcd_thread_entry.c.obj
+[145/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_hcd_transfer_request.c.obj
+[146/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_hnp_polling_thread_entry.c.obj
+[147/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_interface_endpoint_get.c.obj
+[148/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_interface_instance_create.c.obj
+[149/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_initialize.c.obj
+[150/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_interface_set.c.obj
+[151/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_interfaces_scan.c.obj
+[152/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_interface_setting_select.c.obj
+[153/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_interface_instance_delete.c.obj
+[154/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_new_configuration_create.c.obj
+[155/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_new_device_create.c.obj
+[156/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_new_device_get.c.obj
+[157/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_new_endpoint_create.c.obj
+[158/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_rh_change_process.c.obj
+[159/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_new_interface_create.c.obj
+[160/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_rh_device_extraction.c.obj
+[161/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_rh_device_insertion.c.obj
+[162/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_role_swap.c.obj
+[163/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_transfer_request_abort.c.obj
+[164/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_transfer_request.c.obj
+[165/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_transfer_run.c.obj
+[166/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_uninitialize.c.obj
+[167/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_host_stack_tasks_run.c.obj
+[168/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_system_error_handler.c.obj
+[169/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_system_initialize.c.obj
+[170/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_system_tasks_run.c.obj
+[171/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_system_uninitialize.c.obj
+[172/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_trace_event_update.c.obj
+[173/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_trace_event_insert.c.obj
+[174/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_trace_object_unregister.c.obj
+[175/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_trace_object_register.c.obj
+[176/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_debug_log.c.obj
+[177/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_debug_callback_register.c.obj
+[178/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_delay_ms.c.obj
+[179/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_descriptor_pack.c.obj
+[180/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_error_callback_register.c.obj
+[181/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_descriptor_parse.c.obj
+[182/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_event_flags_create.c.obj
+[183/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_event_flags_get.c.obj
+[184/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_event_flags_delete.c.obj
+[185/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_event_flags_set.c.obj
+[186/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_long_get.c.obj
+[187/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_allocate.c.obj
+[188/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_long_get_big_endian.c.obj
+[189/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_long_put.c.obj
+[190/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_long_put_big_endian.c.obj
+[191/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_allocate_mulc_safe.c.obj
+[192/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_allocate_add_safe.c.obj
+[193/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_allocate_mulv_safe.c.obj
+[194/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_byte_pool_create.c.obj
+[195/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_byte_pool_search.c.obj
+[196/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_copy.c.obj
+[197/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_compare.c.obj
+[198/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_free.c.obj
+[199/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_set.c.obj
+[200/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_memory_free_block_best_get.c.obj
+[201/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_mutex_create.c.obj
+[202/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_mutex_delete.c.obj
+[203/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_mutex_off.c.obj
+[204/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_pci_read.c.obj
+[205/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_mutex_on.c.obj
+[206/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_pci_class_scan.c.obj
+[207/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_pci_write.c.obj
+[208/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_physical_address.c.obj
+[209/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_semaphore_create.c.obj
+[210/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_semaphore_delete.c.obj
+[211/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_set_interrupt_handler.c.obj
+[212/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_semaphore_put.c.obj
+[213/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_semaphore_get.c.obj
+[214/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_short_get.c.obj
+[215/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_short_get_big_endian.c.obj
+[216/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_short_put.c.obj
+[217/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_short_put_big_endian.c.obj
+[218/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_string_length_check.c.obj
+[219/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_string_length_get.c.obj
+[220/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_create.c.obj
+[221/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_delete.c.obj
+[222/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_string_to_unicode.c.obj
+[223/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_relinquish.c.obj
+[224/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_identify.c.obj
+[225/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_resume.c.obj
+[226/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_schedule_other.c.obj
+[227/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_suspend.c.obj
+[228/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_timer_create.c.obj
+[229/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_thread_sleep.c.obj
+[230/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_unicode_to_string.c.obj
+[231/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_timer_delete.c.obj
+[232/303] Building C object CMakeFiles/UsbMic.dir/48f3b093e25756579d7139f84dc03833/Middlewares/ST/usbx/common/core/src/ux_utility_virtual_address.c.obj
+[233/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_callback.c.obj
+[234/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_endpoint_create.c.obj
+[235/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_endpoint_destroy.c.obj
+[236/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_endpoint_reset.c.obj
+[237/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_endpoint_stall.c.obj
+[238/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_endpoint_status.c.obj
+[239/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_frame_number_get.c.obj
+[240/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_function.c.obj
+[241/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio10_control_process.c.obj
+[242/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_transfer_request.c.obj
+[243/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_initialize.c.obj
+[244/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_initialize_complete.c.obj
+[245/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_interrupt_handler.c.obj
+[246/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_transfer_abort.c.obj
+[247/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_uninitialize.c.obj
+[248/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_stm32_device_controllers/ux_dcd_stm32_transfer_run.c.obj
+[249/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_activate.c.obj
+[250/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio20_control_process.c.obj
+[251/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_change.c.obj
+[252/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_entry.c.obj
+[253/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_deactivate.c.obj
+[254/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_feedback_set.c.obj
+[255/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_control_request.c.obj
+[256/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_feedback_get.c.obj
+[257/303] Building C object CMakeFiles/UsbMic.dir/6af94def1fcd94e01635324c6ad880d4/common/usbx_device_classes/src/ux_device_class_audio_feedback_task_function.c.obj
+[258/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_frame_write.c.obj
+[259/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_interrupt_send.c.obj
+[260/303] Building C object CMakeFiles/UsbMic.dir/6af94def1fcd94e01635324c6ad880d4/common/usbx_device_classes/src/ux_device_class_audio_interrupt_task_function.c.obj
+[261/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_initialize.c.obj
+[262/303] Building C object CMakeFiles/UsbMic.dir/6af94def1fcd94e01635324c6ad880d4/common/usbx_device_classes/src/ux_device_class_audio_interrupt_thread_entry.c.obj
+[263/303] Building C object CMakeFiles/UsbMic.dir/6af94def1fcd94e01635324c6ad880d4/common/usbx_device_classes/src/ux_device_class_audio_feedback_thread_entry.c.obj
+[264/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_ioctl.c.obj
+[265/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_read_frame_free.c.obj
+[266/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio_read_task_function.c.obj
+[267/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_reception_start.c.obj
+[268/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_read_frame_get.c.obj
+[269/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_sample_read16.c.obj
+[270/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio_read_thread_entry.c.obj
+[271/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_sample_read32.c.obj
+[272/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_sample_read24.c.obj
+[273/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_sample_read8.c.obj
+[274/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_speed_get.c.obj
+[275/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_stream_get.c.obj
+[276/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_tasks_run.c.obj
+[277/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio_transmission_start.c.obj
+[278/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_unitialize.c.obj
+[279/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio_write_task_function.c.obj
+[280/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio_write_frame_commit.c.obj
+[281/303] Building C object CMakeFiles/UsbMic.dir/396b9d2163745b13bad4c286b6735486/ST/usbx/common/usbx_device_classes/src/ux_device_class_audio_write_frame_get.c.obj
+[282/303] Building C object CMakeFiles/UsbMic.dir/63136b87344513b50ad39c9658b397ac/usbx/common/usbx_device_classes/src/ux_device_class_audio_write_thread_entry.c.obj
+[283/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Src/system_stm32h5xx.c.obj
+[284/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_rcc_ex.c.obj
+[285/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_icache.c.obj
+[286/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_cortex.c.obj
+[287/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_rcc.c.obj
+[288/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_flash.c.obj
+[289/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_flash_ex.c.obj
+[290/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_gpio.c.obj
+[291/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_dma.c.obj
+[292/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pwr.c.obj
+[293/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_dma_ex.c.obj
+[294/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal.c.obj
+[295/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_exti.c.obj
+[296/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_uart.c.obj
+[297/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pwr_ex.c.obj
+[298/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_uart_ex.c.obj
+[299/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_i2s.c.obj
+[300/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pcd.c.obj
+[301/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/3e0753b6a2ad5edfea5cc45ee12e3c81/STM32H5xx_HAL_Driver/Src/stm32h5xx_hal_pcd_ex.c.obj
+[302/303] Building C object cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/48f3b093e25756579d7139f84dc03833/Drivers/STM32H5xx_HAL_Driver/Src/stm32h5xx_ll_usb.c.obj
+[303/303] Linking C executable UsbMic.elf; Generating UsbMic.hex / .bin and printing size
+Memory region         Used Size  Region Size  %age Used
+             RAM:       17640 B       272 KB      6.33%
+           FLASH:       82224 B       512 KB     15.68%
+   text	   data	    bss	    dec	    hex	filename
+  82060	    164	  17448	  99672	  18558	C:/Users/27348/Desktop/Activity-Project/EEWorld/Let‘s_do_2026_4/任务/07_实用音频控制项/build/Debug/UsbMic.elf
+
+=== Artifacts in build\Debug ===
+  UsbMic.bin           82224 bytes  19:51:20
+  UsbMic.elf         2181208 bytes  19:51:20
+  UsbMic.hex          231388 bytes  19:51:20
+
+=== A3 build OK (exit code 0) ===

@@ -1,0 +1,5 @@
+B2 offline reference_test.c (host gcc 16.1.0) @ 2026-12-17
+PASS B1/B2 tick wrap, greeting length, signed 24-bit conversion
+PASS B3 FIFO and four UAC1 descriptor layouts
+PASS A2/A3 rate, range, level and mute
+PASS A1 state transitions (simulation)

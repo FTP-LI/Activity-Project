@@ -1,0 +1,17 @@
+B3 UAC1 config descriptor (uac1_mic.h uac_config dual=0 controls=0 attrs=0x80 power=100)
+uac_config(dual=0,controls=0,attrs=0x80,power=100) -> 100 bytes
+09 02 64 00 02 01 00 80 64 09 04 00 00 00 01 01
+00 00 09 24 01 00 01 1E 00 01 01 0C 24 02 01 01
+02 00 01 00 00 00 00 09 24 03 03 01 01 00 01 00
+09 04 01 00 00 01 02 00 00 09 04 01 01 01 01 02
+00 00 07 24 01 03 01 01 00 0B 24 02 01 01 02 10
+01 80 3E 00 09 05 81 05 22 00 01 00 00 07 25 01
+00 00 00 00
+
+Device descriptor (18 bytes): 12 01 00 02 00 00 00 40 83 04 41 57 00 01 01 02 03 01
+  bcdUSB=0x0200  bDeviceClass=0  bMaxPacketSize0=64  idVendor=0x0483  idProduct=0x5741  bcdDevice=0x0100  bNumConfigurations=1
+Strings: 1="EEWorld"  2="NUCLEO-H533RE UAC1 Mic"  3="0001"
+Config summary: 100 bytes, 2 interfaces (IF0 AudioControl, IF1 AudioStreaming alt0/alt1),
+  AC: UAC1.0, IT ID1 type 0x0201, OT ID3 type 0x0101 src=1, no controls (controls=0, dual=0)
+  AS: Type I PCM, 1 ch, 2 bytes/sample, 16 valid bits, 1 discrete freq 16000 Hz (80 3E 00)
+  EP 0x81: isochronous async IN, wMaxPacketSize=34 (17 samples), bInterval=1

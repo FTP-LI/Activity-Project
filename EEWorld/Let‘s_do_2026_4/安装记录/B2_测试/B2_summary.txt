@@ -1,0 +1,8 @@
+B2 60 s summary (COM7 115200, firmware built 2026-12-17 16:40, ICS-43434 wired, SEL low = left slot)
+windows=60 span=60.0 s total_samples=960576 average_rate=16009.6 Hz
+overrun_total=0 dma_err_total=0 halves_delta=10006 fulls_delta=5003
+quiet windows (rms<8000): n=27 rms min/avg/max = 4606/5675/7433, max |peak|=103330
+speech/strong windows (rms>=10000): n=27 rms min/avg/max = 10229/20132/53706, max |peak|=426538
+RMS speech_max / quiet_avg = 9.46
+samples per 1 s window min/max = 15936/16032
+quiet baseline rows: rms about 4600-7400; speaking rows rise to 10000-53706 and peaks exceed 100k-400k (raw signed24 units before >>8)
